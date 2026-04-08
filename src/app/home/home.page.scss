@@ -1,0 +1,187 @@
+ion-content {
+  --background: #fff0f5;
+}
+
+ion-header ion-toolbar {
+  --background: #ff80ab;
+  --color: #ffffff;
+  --border-width: 0;
+  box-shadow: 0 3px 12px rgba(255, 105, 155, 0.3);
+
+  ion-title {
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: 1px;
+    text-align: center;
+  }
+}
+
+//Contenedor principal
+#container {
+  height: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 14px;
+}
+
+//Mensaje lista vacía
+.empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  p {
+    margin: 6px 0;
+    font-size: 16px;
+    color: #f48fb1;
+  }
+
+  p:first-child {
+    font-size: 20px;
+    font-weight: 800;
+    color: #e91e8c;
+  }
+}
+
+
+ion-list {
+  background: transparent;
+  padding: 0;
+}
+
+//Cada item
+ion-item-sliding {
+  margin-bottom: 12px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(255, 105, 155, 0.15);
+}
+
+//Colores pastel rotativos por item
+ion-item {
+  --border-color: transparent;
+  --border-width: 0;
+  --padding-start: 12px;
+  --inner-padding-end: 12px;
+  --min-height: 68px;
+  border-radius: 20px;
+
+  ion-label {
+    font-size: 15px;
+    font-weight: 700;
+    white-space: normal !important;
+  }
+}
+
+//Color para cada tarea
+.item-color-0 {
+  --background: #ffd6e7;
+  ion-label { color: #c2185b; }
+}
+.item-color-1 {
+  --background: #c8f0c8;
+  ion-label { color: #2e7d32; }
+}
+.item-color-2 {
+  --background: #b3d9f7;
+  ion-label { color: #1565c0; }
+}
+.item-color-3 {
+  --background: #fff0a0;
+  ion-label { color: #f57f17; }
+}
+.item-color-4 {
+  --background: #e0c3f5;
+  ion-label { color: #7b1fa2; }
+}
+
+//chulito de listo
+.checkbox {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%; // ← círculo
+  border: 2.5px solid #f48fb1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+  flex-shrink: 0;
+  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  cursor: pointer;
+
+  ion-icon {
+    color: #ffffff;
+    font-size: 17px;
+  }
+
+  &.checked {
+    background: #e91e8c;
+    border-color: #e91e8c;
+    transform: scale(1.1);
+  }
+}
+
+//Completado
+.done {
+  opacity: 0.6;
+
+  ion-label {
+    text-decoration: line-through;
+  }
+}
+
+//Botones del slide
+ion-item-sliding {
+  margin-bottom: 12px;
+  border-radius: 20px;
+  overflow: visible;
+  box-shadow: 0 3px 10px rgba(255, 105, 155, 0.15);
+}
+
+ion-item-options {
+  background: transparent;
+  gap: 6px;
+  padding-left: 6px;
+}
+
+ion-item-option {
+  font-size: 11px;
+  font-weight: 700;
+  min-width: 70px;
+  border-radius: 14px !important;
+  overflow: hidden;
+  margin: 4px 2px;
+
+  &[color="warning"] {
+    --background: #ffb74d;
+    --color: #ffffff;
+    --border-radius: 14px;
+  }
+
+  &[color="danger"] {
+    --background: #f06292;
+    --color: #ffffff;
+    --border-radius: 14px;
+  }
+}
+
+//Botón Flotante
+ion-fab {
+  margin-bottom: 30px;
+  margin-right: 6px;
+}
+
+ion-fab-button {
+  --background: #e91e8c;
+  --background-activated: #c2185b;
+  --box-shadow: 0 4px 18px rgba(233, 30, 140, 0.45);
+  width: 70px !important;
+  height: 70px !important;
+
+  ion-icon {
+    font-size: 36px !important;
+  }
+}
